@@ -1,38 +1,64 @@
 # 8BitDo Retro R8 Mouse Monitor
 
 [![Version](https://img.shields.io/badge/Version-v1.1.0-0078D4?style=flat-square)](docs/releases/v1.1.0.md)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078D4?style=flat-square&logo=windows)](https://github.com/generalfn27/R8MouseMonitor/releases)
-[![.NET 10](https://img.shields.io/badge/.NET-10%20WPF-512BD4?style=flat-square&logo=dotnet)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
-[![Network](https://img.shields.io/badge/Network-100%25%20Offline-18181B?style=flat-square)](#privacy--safety)
-[![License](https://img.shields.io/badge/License-MIT%20(v1.1.0%20packages)-34D399?style=flat-square)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?style=flat-square&logo=windows)](https://github.com/generalfn27/R8MouseMonitor/releases)
+[![Network](https://img.shields.io/badge/100%25%20Offline-No%20Tracking-18181B?style=flat-square)](#safe--100-offline)
 
-A lightweight Windows 10/11 system-tray monitor and live control panel for the **8BitDo Retro R8 Mouse**, supporting **Wired USB-C**, **2.4 GHz USB receiver**, and **Bluetooth LE** with automatic tri-mode switching.
+A tiny, fast Windows tray app for the **8BitDo Retro R8 Mouse**. See your real battery level at a glance, change DPI and mouse settings in seconds, and remap side buttons — works over **USB-C**, **2.4 GHz wireless dongle**, and **Bluetooth**.
 
 <p align="center">
-  <img src="docs/screenshots/v1.1.0/overview-NEdition.png" alt="R8MouseMonitor v1.1.0 Overview in N Edition dark theme" width="420" />
+  <img src="docs/screenshots/v1.1.0/overview-NEdition.png" alt="R8MouseMonitor v1.1.0 in N Edition dark theme" width="420" />
   &nbsp;&nbsp;
-  <img src="docs/screenshots/v1.1.0/overview-NEdition-light.png" alt="R8MouseMonitor v1.1.0 Overview in N Edition light theme" width="420" />
+  <img src="docs/screenshots/v1.1.0/overview-NEdition-light.png" alt="R8MouseMonitor v1.1.0 in N Edition light theme" width="420" />
 </p>
 
 <p align="center">
   <strong>v1.1.0</strong> ·
-  <a href="docs/releases/v1.1.0.md">Release notes</a> ·
-  <a href="docs/theme-gallery.md">All 10 theme screenshots</a> ·
-  <a href="docs/performance.md">Measured resource usage</a> ·
-  <a href="docs/button-mapping.md">Button mapping guide</a> ·
-  <a href="https://github.com/generalfn27/R8MouseMonitor/releases">Downloads</a>
+  <a href="https://github.com/generalfn27/R8MouseMonitor/releases">Download</a> ·
+  <a href="#quick-start-plug--play">Quick Start</a> ·
+  <a href="docs/theme-gallery.md">All 10 Theme Screenshots</a> ·
+  <a href="docs/button-mapping.md">Button Mapping Guide</a> ·
+  <a href="docs/releases/v1.1.0.md">Release Notes</a>
 </p>
 
 ---
 
-## Theme Gallery (5 Palettes × Light, Dark & System)
+## Quick Start (Plug & Play)
 
-Choose a color palette in **Settings → Appearance**. Each palette supports **Light**, **Dark**, and **System** (follows your Windows theme automatically).
+No installer needed — just download, unzip, and run.
+
+### Step 1: Download the ZIP
+Go to the [Releases page](https://github.com/generalfn27/R8MouseMonitor/releases) and pick **one** of these two files:
+
+- **Easiest (Recommended):** `R8MouseMonitor-v1.1.0-win-x64-portable.zip` (~67 MB)
+  - Works right out of the box. Nothing else to install.
+- **Smallest download:** `R8MouseMonitor-v1.1.0-win-x64-lite.zip` (~725 KB)
+  - Tiny file size, requires the free [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) if you don't already have it.
+
+### Step 2: Unzip & Run
+1. Right-click the downloaded `.zip` file and click **Extract All...**
+2. Open the extracted folder and double-click **`R8MouseMonitor.exe`**.
+   - *First time seeing a blue Windows SmartScreen popup?* Click **More info** → **Run anyway**. (The app is free, community-made, and unsigned.)
+3. Look in the **bottom-right corner of your Windows taskbar** (the system tray) and click the mouse icon to open the app.
+
+### Step 3: Everyday Use
+- **See battery anytime:** The taskbar icon changes color with your battery level (blue while charging, green > 40%, amber 21–40%, red ≤ 20%). You also get Windows low-battery alerts at 20% and 10%.
+- **Change mouse settings:** Click the tray icon → **Mouse** to switch DPI stages, edit DPI values (50–26,000), change polling rate, scroll speed, scroll direction, handedness, or lift-off distance.
+- **Remap buttons:** Open **Mouse → Button mapping** (on USB-C or 2.4 GHz dongle) to change your side buttons or wheel click. [Simple button mapping guide](docs/button-mapping.md)
+- **Pick a theme:** Open **Settings → Appearance** to choose from 5 Retro R8 themes in Light, Dark, or Automatic (follows Windows).
+- **Auto-start with Windows:** Turn on **Start with Windows** in **Settings** so it launches automatically when you turn on your PC.
+- **Using 8BitDo Ultimate Software V2?** No problem — R8 Mouse Monitor automatically pauses while Ultimate Software is open and resumes when you close it.
+
+---
+
+## All 5 Theme Colors (Light & Dark)
+
+Match your mouse edition or your desktop style in **Settings → Appearance** (Light, Dark, or System).
 
 <details>
-<summary><strong>Click to view all 10 theme screenshots (Light &amp; Dark)</strong></summary>
+<summary><strong>Click here to view all 10 theme screenshots</strong></summary>
 
-| Palette | Light | Dark |
+| Theme | Light | Dark |
 | --- | --- | --- |
 | **N Edition** | [![N Edition, light](docs/screenshots/v1.1.0/overview-NEdition-light.png)](docs/screenshots/v1.1.0/overview-NEdition-light.png) | [![N Edition, dark](docs/screenshots/v1.1.0/overview-NEdition.png)](docs/screenshots/v1.1.0/overview-NEdition.png) |
 | **C64 Edition** | [![C64 Edition, light](docs/screenshots/v1.1.0/overview-C64Edition-light.png)](docs/screenshots/v1.1.0/overview-C64Edition-light.png) | [![C64 Edition, dark](docs/screenshots/v1.1.0/overview-C64Edition.png)](docs/screenshots/v1.1.0/overview-C64Edition.png) |
@@ -46,74 +72,59 @@ Or open the full [Theme Gallery page](docs/theme-gallery.md).
 
 ---
 
-## Features
+## What It Can Do
 
-- **Tri-Mode Auto-Switching:** Automatically detects and switches between **Wired USB-C**, **Bluetooth LE**, and **2.4 GHz Wireless** — including seamless Bluetooth switching even while your 2.4 GHz receiver stays plugged in.
-- **Real Hardware Battery % & Voltage:** Displays live hardware battery percentage, battery voltage (`V`), charging status, and local battery history across all three modes, with low-battery Windows notifications at `20%` and `10%`.
-- **Live Performance Controls & 6-Stage DPI Editor:**
-  - Switch active DPI stages with one click, enable/disable stages (`S1–S6`), and customize DPI values (`50–26,000` DPI).
-  - Direct shortcut from the **DPI switch** to customize its stage cycle.
-  - Switch polling rate (`100 / 125 / 133 Hz` on Bluetooth, up to `4000 Hz` on 2.4 GHz, up to `8000 Hz` on USB-C).
-  - Control Lift-Off Distance (`1 mm` / `2 mm`), Handedness (`Right` / `Left`), Scroll Direction (`Standard` / `Natural`), and 15-level Scroll Speed (`0–14`).
-- **Button Mapping & Default Profiles *(new in v1.1.0)*:**
-  - Read and stage supported wheel-click and side-button assignments over USB-C or the 2.4 GHz receiver, with **Reset to defaults** and reusable local templates via **Profiles → New default profile**. [Button mapping guide](docs/button-mapping.md)
-- **Guided Diagnostics *(new in v1.1.0)*:**
-  - Multi-sample responsiveness checks, sanitized diagnostic export, and detailed mapping suspension logging (`--diag-level 1`).
-- **5 Themes in Light, Dark & System Modes *(new in v1.1.0)*:**
-  - N Edition, C64 Edition, Forest Wonder, Xbox Edition, and Gears of War: E-Day.
-- **Firmware Info & DPI OSD:** Shows your active onboard profile and Mouse/Dongle firmware versions, plus an optional 1.2-second corner **DPI OSD** when changing DPI via the mouse button.
-- **Ultimate Software V2 Friendly:** Automatically pauses and releases the HID device handle whenever **8BitDo Ultimate Software V2** is running, then resumes when it closes.
+- **Automatic Tri-Mode Switching:** Seamlessly switches between **USB-C**, **2.4 GHz wireless**, and **Bluetooth** — even when your 2.4 GHz dongle stays plugged in.
+- **Live Battery % & Voltage:** Real hardware battery readings, charging status, battery history, and low-battery alerts at `20%` and `10%`.
+- **Full Mouse Controls:**
+  - Switch DPI stages with one click or customize all 6 stages (`50–26,000` DPI).
+  - Change polling rate (`100–133 Hz` on Bluetooth, up to `4000 Hz` on 2.4 GHz, up to `8000 Hz` on USB-C).
+  - Adjust Lift-Off Distance (`1 mm` / `2 mm`), Left/Right Handed mode, Scroll Direction, and Scroll Speed (`0–14`).
+- **Button Mapping & Profiles *(new in v1.1.0)*:** Remap side buttons and wheel click, reset to defaults with one click, and save your own profiles.
+- **On-Screen DPI Pop-up:** Optional quick corner pop-up when you change DPI using the button on your mouse.
+- **Mouse & Receiver Firmware Info:** View your mouse and dongle firmware versions right inside the app.
 
 ---
 
-## Measured Resource Usage (v1.1.0 Lite)
+## Very Light on Your PC
 
-Measured on the packaged **v1.1.0 Lite** executable on Windows 11 x64 (Ryzen 7 5700G, 16 logical processors, .NET 10 Desktop Runtime). Values are medians with min–max ranges. [Full methodology & notes](docs/performance.md)
+Tested with the **v1.1.0 Lite** app on Windows 11 (Ryzen 7 5700G). When sitting in your taskbar, it uses almost zero CPU and very little memory. [See full test details](docs/performance.md)
 
-| Workload | CPU, whole machine (%) | CPU, one logical core (%) | Private Bytes (MB) | Working Set (MB) |
-| --- | ---: | ---: | ---: | ---: |
-| **Offline tray (window closed)** | **0.017%** (`0.012–0.022%`) | 0.273% (`0.195–0.351%`) | **21.8 MB** (`21.6–22.0 MB`) | **78.2 MB** (`78.0–78.3 MB`) |
-| **Connected Battery page (2.4 GHz)** | **0.128%** | 2.043% | **89.3 MB** (`86.8–95.0 MB`) | **153.4 MB** (`151.7–160.3 MB`) |
+| What the app is doing | CPU Usage | Memory (Private) | Memory (Total with shared Windows files) |
+| --- | ---: | ---: | ---: |
+| **Running in the taskbar (window closed)** | **0.017%** | **21.8 MB** | **78.2 MB** |
+| **Window open on Battery page (2.4 GHz)** | **0.128%** | **89.3 MB** | **153.4 MB** |
 
-> **Note on Windows memory metrics:** **Private Bytes** is memory committed privately to the process (~21.8 MB in the tray); **Working Set** is total resident memory including shared Windows/.NET pages (~78.2 MB in the tray). Actual usage varies with polling rate, open pages, and device activity.
-
----
-
-## Download & Install
-
-1. Download **v1.1.0** from [GitHub Releases](https://github.com/generalfn27/R8MouseMonitor/releases):
-   - **`R8MouseMonitor-v1.1.0-win-x64-lite.zip`** (~725 KB) — lightweight package; requires the [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
-   - **`R8MouseMonitor-v1.1.0-win-x64-portable.zip`** (~67.2 MB) — self-contained; includes the .NET 10 Windows Desktop runtime with no extra install required.
-2. *(Recommended)* Verify the download's SHA-256 hash against [v1.1.0 checksums](docs/releases/v1.1.0.md#sha-256-checksums):
-   ```powershell
-   Get-FileHash -Algorithm SHA256 .\R8MouseMonitor-v1.1.0-win-x64-lite.zip
-   ```
-3. Extract the ZIP to a folder of your choice and run **`R8MouseMonitor.exe`** — it starts in the Windows system tray (left-click the tray icon to open the monitor).
-4. *(Optional)* Enable **Start with Windows** in **Settings** to launch automatically at sign-in.
+*Actual usage can vary slightly depending on your mouse polling rate, open pages, and Windows setup.*
 
 ---
 
-## Privacy & Safety
+## Safe & 100% Offline
 
-- **100% Offline:** Makes zero network requests and collects zero telemetry.
-- **No Administrator Privileges Required:** Runs completely in user space.
-- **Unsigned Preview Notice:** The v1.1.0 binaries are unsigned; Windows SmartScreen may prompt on first launch. Always verify the SHA-256 checksum from the official release page.
-- **Local Data Only:** Stores your preferences, profiles, and last hardware battery reading locally in `%LocalAppData%\R8MouseMonitor\`.
+- **No Internet Required:** Never connects to the internet and never collects or sends any data.
+- **No Admin Rights Needed:** Runs as a normal user app — no drivers or system changes installed.
+- **Easy to Uninstall:** Just close the app from the tray icon and delete the folder. Your settings are saved locally in `%LocalAppData%\R8MouseMonitor\`.
+
+<details>
+<summary>Optional: Verify download checksums (SHA-256)</summary>
+
+If you want to verify your downloaded ZIP file matches the official release, see the [v1.1.0 checksums](docs/releases/v1.1.0.md#optional-verify-your-download-sha-256).
+
+</details>
 
 ---
 
-## Feedback & Bug Reports
+## Need Help or Found a Bug?
 
-Please open an issue in the [Issues](https://github.com/generalfn27/R8MouseMonitor/issues) tab and include:
-- Your Windows version (10 / 11 x64)
-- Connection mode (`USB-C`, `2.4 GHz`, or `Bluetooth LE`)
-- Mouse and Dongle firmware versions shown in the app
-- *(Optional)* A sanitized diagnostics export from **Diagnostics → Recovery & events**
+Open a post in the [Issues](https://github.com/generalfn27/R8MouseMonitor/issues) tab and let us know:
+- Your Windows version (Windows 10 or 11)
+- How your mouse is connected (`USB-C`, `2.4 GHz`, or `Bluetooth`)
+- Your Mouse and Dongle firmware versions (shown in the app)
 
 ---
 
 ## License
 
-Each v1.1.0 release ZIP includes the project's `LICENSE.txt` (MIT) and applicable .NET runtime notices. See [LICENSE](LICENSE) for repository terms.
+Each v1.1.0 ZIP includes `LICENSE.txt` (MIT) and standard .NET notices. See [LICENSE](LICENSE) for repository terms.
 
-*8BitDo and Retro R8 are trademarks of 8BitDo Tech HK Ltd. This is an independent community companion tool and is not affiliated with or endorsed by 8BitDo.*
+*8BitDo and Retro R8 are trademarks of 8BitDo Tech HK Ltd. This is an independent community tool and is not affiliated with 8BitDo.*

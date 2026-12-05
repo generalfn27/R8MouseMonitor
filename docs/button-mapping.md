@@ -1,29 +1,38 @@
-# Button mapping and the DPI switch
+# Button Mapping & DPI Switch Guide
 
-Open **Mouse → Button mapping** with the mouse on USB-C or its 2.4 GHz receiver. Close 8BitDo Ultimate Software so the monitor can obtain exclusive access. Wait for the current assignments or choose **Read from mouse**. Select a side button or **Wheel click**, choose an action, then select **Apply to mouse**. Check the verified assignment after the readback.
+You can remap the side buttons and wheel click on your 8BitDo Retro R8 Mouse right from the app.
 
-- **Reset to defaults** stages the handedness-appropriate Forward and Back buttons, disables the other side, and restores Middle click to the wheel. Apply writes the staged assignments.
-- **Profiles → New default profile** saves a local right-handed template with the default mapping and a six-stage DPI table. Use the profile preview to review every setting before applying it.
-- **DPI switch → Customize DPI stages** opens the enabled-stage and DPI value controls. The supported HID mapping records cover main clicks, the wheel click and four side buttons. The main clicks are protected and firmware 11.03 has no verified mapping record for the physical DPI switch. The documented switch action is to cycle DPI stages. [8BitDo manual](https://download.8bitdo.com/Manual/Other/8BitDo-Retro-R8-Mouse-Xbox-Edition.pdf#page=4)
+## How to Remap a Button
 
-Keep local-draft-only actions in a profile for review. Live assignment availability depends on the precise action, original assignment, firmware and transport.
+1. Connect your mouse using the **USB-C cable** or the **2.4 GHz wireless dongle** *(button mapping is not available over Bluetooth)*.
+2. Make sure **8BitDo Ultimate Software V2** is closed so the two apps don't conflict.
+3. Open **Mouse → Button mapping** in R8 Mouse Monitor.
+4. Wait a moment for your current button layout to load (or click **Read from mouse**).
+5. Click a **side button** or **Wheel click**, pick the new action you want, and click **Apply to mouse**.
 
-## When mapping is suspended
+## Helpful Shortcuts
 
-A reply that fails correlation or an exchange that ends without a verified response suspends mapping for that transport in the current monitor process. Battery and ordinary settings can still be online. Restart the monitor to establish a fresh mapping session. Review any unresolved recovery warning before attempting another write.
+- **Reset to defaults:** Sets the side buttons back to standard Forward and Back (matching your left/right-handed setting), disables the opposite side, and sets the wheel back to Middle click. Click **Apply to mouse** to save.
+- **Save a default profile:** Go to **Profiles → New default profile** to create a clean backup template with default button mappings and 6 DPI stages.
+- **DPI button:** Clicking the **DPI switch** takes you straight to the DPI stage editor so you can customize the stages it cycles through. *(Left click, right click, and the DPI button's cycle behavior are protected so you don't accidentally lock yourself out.)*
 
-If suspension repeats, close the monitor, then run the preview from its folder with detailed capture enabled for the session.
+## Troubleshooting
+
+If button mapping temporarily pauses (for example, if the mouse didn't reply in time):
+- Your battery reading and regular mouse settings will keep working normally.
+- Simply **close and reopen R8 Mouse Monitor** to reconnect button mapping, and make sure 8BitDo Ultimate Software is closed.
+
+<details>
+<summary>Advanced: Exporting a diagnostic log for bug reports</summary>
+
+If button mapping pauses repeatedly, close the app and launch it from PowerShell in your app folder with extra logging turned on:
 
 ```powershell
 .\R8MouseMonitor.exe --diag-level 1
 ```
 
-Reproduce the issue in **Mouse → Button mapping**. In **Diagnostics → Recovery & events**, look for a `NativeMapping` event. Export the sanitized diagnostics before restarting. The capture-level control on the Diagnostics page applies while that page is active.
+Reproduce the issue in **Mouse → Button mapping**, then go to **Diagnostics → Recovery & events** and click **Export** before restarting. You can attach that sanitized file to a GitHub Issue.
 
-| Event | Meaning | Export values |
-| --- | --- | --- |
-| `ReplyMismatch` | A reply did not match the pending mapping exchange. | Expected selector or slot, observed selector or slot |
-| `UnexpectedReply` | A mapping reply arrived without an eligible pending mapping exchange. | `-1`, observed selector or slot |
-| `ExchangeIncomplete` | A dispatched exchange ended without a verified reply. | Requested selector or slot, numeric transport outcome |
+</details>
 
-[v1.1.0 release notes and checksums](releases/v1.1.0.md)
+[Back to v1.1.0 Release Notes](releases/v1.1.0.md)

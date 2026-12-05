@@ -1,12 +1,21 @@
-# Resource usage in v1.1.0
+# PC Resource Usage (v1.1.0)
 
-These are measurements of the public Preview Lite executable on Windows 11 x64 with a Ryzen 7 5700G, 16 logical processors and the .NET 10 Desktop Runtime. The tray ran offline in two independent 40-second windows after startup. The Battery page used a read-only 2.4 GHz connection for one 65-second window when available. CPU is the average process CPU during each window. Memory is sampled every five seconds. Table values are medians with min–max ranges.
+R8 Mouse Monitor is built to sit quietly in your Windows taskbar without slowing down your PC or games.
 
-| Workload | CPU, whole machine (%) | CPU, one logical core (%) | Private Bytes (MB) | Working Set (MB) |
-| --- | ---: | ---: | ---: | ---: |
-| Offline tray, window closed | 0.017 (0.012–0.022) | 0.273 (0.195–0.351) | 21.8 (21.6–22.0) | 78.2 (78.0–78.3) |
-| Connected Battery page | 0.128 (0.128–0.128) | 2.043 (2.043–2.043) | 89.3 (86.8–95.0) | 153.4 (151.7–160.3) |
+## Summary
 
-Private Bytes is memory committed privately to the process. Working Set is the resident memory Windows reports for the process, including shared pages. Device polling, open pages and Windows configuration can change both measures.
+- **Sitting in the taskbar (window closed):** ~**0.02% CPU** (`0.017%` median) and **21.8 MB** private memory (**78.2 MB** total including shared Windows/.NET files).
+- **Window open on the Battery page (2.4 GHz):** ~**0.13% CPU** (`0.128%`) and **89.3 MB** private memory (**153.4 MB** total).
 
-The Lite and Portable packages each opened and closed the tray and all eight app pages with zero device commands in offline smoke tests.
+## Test Results (v1.1.0 Lite)
+
+Measured on Windows 11 x64 (Ryzen 7 5700G, 16 logical processors, .NET 10 Desktop Runtime). Values show the median with the min–max range in parentheses.
+
+| What the app was doing | CPU Usage (whole PC) | Memory (Private) | Memory (Total / Working Set) |
+| --- | ---: | ---: | ---: |
+| Running in the taskbar (window closed) | 0.017% (0.012–0.022%) | 21.8 MB (21.6–22.0 MB) | 78.2 MB (78.0–78.3 MB) |
+| Window open on Battery page (2.4 GHz) | 0.128% | 89.3 MB (86.8–95.0 MB) | 153.4 MB (151.7–160.3 MB) |
+
+*Note: **Private memory** (Private Bytes) is the memory used exclusively by the app. **Total memory** (Working Set) also counts shared Windows and .NET libraries already loaded in RAM. Actual numbers vary slightly with mouse polling rate, open tabs, and Windows setup.*
+
+[Back to README](../README.md)
