@@ -51,6 +51,26 @@ Go to the [Releases page](https://github.com/generalfn27/R8MouseMonitor/releases
 
 ---
 
+## Feature Showcase
+
+| New Tray Flyout | Mouse Tester (Polling Rate & A/B Compare) |
+| :---: | :---: |
+| [![New v1.1.0 Tray Flyout](docs/screenshots/v1.1.0/flyout-tray-dark.png)](docs/screenshots/v1.1.0/flyout-tray-dark.png)<br>*Click the taskbar icon for instant battery %, DPI, polling rate, and quick profiles.* | [![Mouse Tester with live polling-rate graph and A/B comparison](docs/screenshots/v1.1.0/mouse-tester.png)](docs/screenshots/v1.1.0/mouse-tester.png)<br>*Record and compare polling-rate stability (e.g., 4000 Hz 2.4 GHz vs. 1000 Hz USB-C).* |
+
+| Mouse Settings & 6-Stage DPI | Button Mapping | Battery & Voltage History |
+| :---: | :---: | :---: |
+| [![Mouse Performance and DPI stages](docs/screenshots/v1.1.0/mouse-performance-xbox.png)](docs/screenshots/v1.1.0/mouse-performance-xbox.png) | [![Button mapping editor](docs/screenshots/v1.1.0/mouse-button-mapping.png)](docs/screenshots/v1.1.0/mouse-button-mapping.png) | [![Battery and voltage history charts](docs/screenshots/v1.1.0/battery-history.png)](docs/screenshots/v1.1.0/battery-history.png) |
+
+### Xbox Edition: Right-Handed vs. Left-Handed
+
+The app matches the real physical sides of the **8BitDo Retro R8 Xbox Edition** — showing the **Red & Green** side buttons in Right-Handed mode, and flipping to the **Blue & Orange** side buttons in Left-Handed mode:
+
+| Right-Handed Mode (Physical Left Side — Red & Green) | Left-Handed Mode (Physical Right Side — Blue & Orange) |
+| :---: | :---: |
+| [![Xbox Edition Right-Handed mode showing Red and Green side buttons](docs/screenshots/v1.1.0/overview-XboxEdition-light.png)](docs/screenshots/v1.1.0/overview-XboxEdition-light.png) | [![Xbox Edition Left-Handed mode showing Blue and Orange side buttons](docs/screenshots/v1.1.0/overview-xbox-left-handed.png)](docs/screenshots/v1.1.0/overview-xbox-left-handed.png) |
+
+---
+
 ## All 5 Theme Colors (Light & Dark)
 
 Match your mouse edition or your desktop style in **Settings → Appearance** (Light, Dark, or System).
